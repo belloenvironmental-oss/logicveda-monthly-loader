@@ -1,0 +1,31 @@
+record_id,client_name,service_line,report_month,hours_worked,project_status,revenue_inr
+LV-2026-001,Aster Labs,Web Development,2026-10,42,Completed,85000
+LV-2026-002,Northstar Retail,UI/UX Design,2026-10,28,In Progress,62000
+LV-2026-003,BrightPath Finance,Automation & Integrations,2026-10,36,Completed,91000
+LV-2026-004,Mira Health,Software Engineering,2026-10,51,In Progress,125000
+LV-2026-005,Orbit Learning,Quality Assurance,2026-10,24,Completed,48000
+LV-2026-006,Cedar Mobility,Mobile Applications,2026-10,45,In Progress,108000
+LV-2026-007,Aster Labs,Cloud Architecture,2026-10,32,Completed,96000
+LV-2026-008,Nova Foods,UI/UX Design,2026-10,19,Completed,43000
+LV-2026-009,Northstar Retail,Software Engineering,2026-10,57,In Progress,142000
+LV-2026-010,Mira Health,Quality Assurance,2026-10,21,Completed,51000
+LV-2026-011,Summit Energy,Automation & Integrations,2026-10,39,In Progress,99000
+LV-2026-012,Orbit Learning,Web Development,2026-10,48,Completed,112000
+LV-2026-013,Cedar Mobility,Mobile Applications,2026-10,33,In Progress,79000
+LV-2026-014,BrightPath Finance,Cloud Architecture,2026-10,26,Completed,74000
+LV-2026-015,Nova Foods,Software Engineering,2026-10,44,In Progress,103000
+LV-2026-016,Aster Labs,Quality Assurance,2026-10,17,Completed,39000
+LV-2026-017,Summit Energy,Web Development,2026-10,62,In Progress,151000
+LV-2026-018,Mira Health,Automation & Integrations,2026-10,29,Completed,68000
+LV-2026-019,Northstar Retail,UI/UX Design,2026-10,23,Completed,55000
+LV-2026-020,Orbit Learning,Software Engineering,2026-10,54,In Progress,131000
+LV-2026-021,Cedar Mobility,Quality Assurance,2026-10,20,Completed,46000
+LV-2026-022,BrightPath Finance,Web Development,2026-10,47,In Progress,116000
+LV-2026-023,Nova Foods,Cloud Architecture,2026-10,31,Completed,88000
+LV-2026-024,Summit Energy,Mobile Applications,2026-10,38,In Progress,97000
+LV-2026-025,Aster Labs,Automation & Integrations,2026-10,27,Completed,64000
+LV-2026-026,Northstar Retail,Web Development,2026-10,41,Completed,102000
+LV-2026-027,Mira Health,UI/UX Design,2026-10,22,In Progress,53000
+LV-2026-028,,Software Engineering,2026-10,30,Completed,70000
+LV-2026-029,Orbit Learning,Quality Assurance,2026-10,-5,In Progress,25000
+LV-2026-030,Cedar Mobility,Cloud Architecture,2026-10,25,On Hold,60000
